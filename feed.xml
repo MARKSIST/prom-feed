@@ -1,11 +1,35 @@
-<?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-27 12:00">
+<?xml version="1.0" encoding="utf-8"?>
+<yml_catalog date="2026-12-27 17:03">
   <shop>
     <name>3D hobby UA</name>
     <currencies>
       <currency id="UAH" rate="1" />
     </currencies>
     <offers>
+      <offer id="tr" available="false">
+        <name>[ЧЕРНЕТКА] тримач для кришок</name>
+        <price>200.00</price>
+        <currencyId>UAH</currencyId>
+        <vendorCode>tr</vendorCode>
+        <description>&lt;p&gt;&lt;b&gt;Тримач для кришок&lt;/b&gt; від 3D hobby UA — це практичний та сучасний аксесуар для організації простору на вашій кухні. Він допомагає компактно та зручно розмістити кришки від каструль та сковорідок, звільняючи робочу поверхню.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;Ключові переваги:&lt;/b&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;Економія місця на кухні та в шафах.&lt;/li&gt;
+  &lt;li&gt;Швидкий доступ до потрібної кришки під час готування.&lt;/li&gt;
+  &lt;li&gt;Міцна та легка 3D-друк конструкція, розрахована на щоденне використання.&lt;/li&gt;
+  &lt;li&gt;Сучасний лаконічний дизайн, що пасує до будь-якого інтер'єру.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;b&gt;Особливості:&lt;/b&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;Ціна: 200.0 UAH.&lt;/li&gt;
+  &lt;li&gt;Надійне кріплення та стійкість.&lt;/li&gt;
+  &lt;li&gt;Простий догляд і легке очищення.&lt;/li&gt;
+  &lt;li&gt;Вироблено в Україні.&lt;/li&gt;
+&lt;/ul&gt;</description>
+        <keywords>тримач для кришок, органайзер для кухні, тримач для кришок каструль, аксесуари для кухні, купити тримач кришок, 3D hobby UA, органайзер для кришок</keywords>
+      </offer>
     </offers>
   </shop>
 </yml_catalog>
